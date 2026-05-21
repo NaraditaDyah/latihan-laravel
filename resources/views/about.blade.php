@@ -34,8 +34,10 @@
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link" href="/home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#solusiid">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#kontakid">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/service">Service</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/proses_pembuatan_patung">Proses Pembuatan Patung</a>
+                    </li>
                 </ul>
             </div>
         </nav>
@@ -209,13 +211,11 @@
         </div>
     </div>
 
+    <footer>
+        <div>Copyright © 2026 Pengrajin Patung Lanmak Studio
+            |<br />
+            Powered by Patung Jogja
+        </div>
+    </footer>
 </body>
-
-<footer>
-    <div>Copyright © 2026 Pengrajin Patung Lanmak Studio
-        |<br />
-        Powered by Pengrajin Patung Jogja
-    </div>
-</footer>
-
 </html>

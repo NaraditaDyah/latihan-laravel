@@ -47,4 +47,20 @@ class LanmakController extends Controller
     {
         return view("about");
     }
+
+    public function service()
+    {
+        return view("service");
+    }
+
+    public function contact()
+    {
+        return view("contact");
+    }
+
+       public function proses_pembuatan_patung()
+    {
+        return view("proses_pembuatan_patung");
+    }
+
 }
